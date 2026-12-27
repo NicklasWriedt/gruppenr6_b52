@@ -115,6 +115,18 @@ h3 {
   font-size: 20px;
 }
 
+/* Sikrer at hjemmesiden mindst fylder hele skærmhøjden */
+#app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Sideindholdet udfylder den resterende plads */
+.page-content {
+  flex: 1;
+}
+
 /* Desktop */
 
 @media screen and (min-width: 1024px) {
