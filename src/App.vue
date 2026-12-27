@@ -1,7 +1,11 @@
-<script setup></script>
+<script setup>
+import { RouterView } from 'vue-router'
+import TheHeader from './components/TheHeader.vue'
+</script>
 
 <template>
-  <h1>B52/AFC</h1>
+  <TheHeader />
+  <RouterView />
 </template>
 
 <style scoped></style>
